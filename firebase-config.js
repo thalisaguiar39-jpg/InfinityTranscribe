@@ -9,5 +9,5 @@ export const firebaseConfig = {
 };
 
 // 2) Cole aqui a chave do reCAPTCHA Enterprise (necessária para a IA funcionar: veja o passo a passo)
-export const recaptchaKey = "COLE_AQUI_A_CHAVE";
+export const recaptchaKey = "6LeHMEAuAAAAAHA30oPd_4qPcr6Mt90CIBLrsFBt";
 export const recaptchaTipo = "enterprise";
